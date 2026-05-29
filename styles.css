@@ -1,0 +1,20 @@
+body{
+    margin :20px;
+    font-family:verdana, geneva, Tahoma, sans-serif;
+}
+.avtar{
+    width: 150px;
+}
+.card{
+    width:400px;
+    margin-right:0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align:center;
+   background-color: #ddebf8;
+   color:black;
+   border-bottom: 6px solid #d8cefe;
+
+}
+
